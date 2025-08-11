@@ -1,0 +1,42 @@
+React is Front End Technology--FE app(Design/UI/Presentation/View)
+React is powerful Javascript library
+---SPA framework
+---component based
+
+
+HTML embedded in Programming language---JS----JSX(presentation/view)
+DOM
+
+
+Develop React App----hello world app in React
+Way1----from scratch
+adding library explicitly using scripts
+creating components---rendering DOM---displaying output
+Old approach----obselote---time consuming
+we cant develop complex app
+
+we will prefer way 2
+
+Way2----using Node's  create-react-app tool
+easy---preferrable-----will use this approach in our course
+
+
+html(DOM)-----JS functions-----components
+
+
+Demos----
+Way 1----Demo1.html-------both html+js code
+
+
+
+
+Self Learning::
+Monolithic App vs Microservices
+Declarative progr vs Imperative Progr
+MPA vs SPA
+React vs Angular
+JS vs JSX
+React----createRoot()
+React--render()
+React components
+
